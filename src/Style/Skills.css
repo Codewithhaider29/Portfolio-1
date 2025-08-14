@@ -1,0 +1,141 @@
+/* Skills Section */
+#skill {
+  padding: 4rem 2rem;
+  background-color: var(--color-ui-2);
+  border-radius: var(--border-radius-4);
+  margin: 2rem;
+  transform: translateY(85px);
+  z-index: 1; 
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 5rem;
+}
+  
+  .section__wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .section__header.center {
+    text-align: center;
+  }
+  
+  .section__header.center .primary__title {
+    background: linear-gradient(to right, var(--color-primary) 0, var(--color-white) 100%);
+    -webkit-background-clip: text; /* For Safari */
+    background-clip: text;
+    color: transparent; /* Hide the original text color */
+    font-size: 25px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 53px;
+    font-weight: 900;
+    margin-bottom: 4rem;
+  }
+  
+  /* Skill Container */
+  #skill .skill__container {
+    grid-gap: 20px;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  
+  /* Skill Card */
+  .skill__card {
+    background: rgba(var(--card-rgb), 0.1);
+    border: 1px solid transparent;
+    border-radius: var(--border-radius-3);
+    padding: 30px 40px;
+    transition: var(--transition);
+  }
+  
+  .skill__card:hover {
+    background: transparent;
+    border-color: var(--color-primary);
+    cursor: default;
+  }
+  
+  .skill__card h3 {
+    color: var(--color-primary);
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+  
+  /* Skill Content */
+  .skill__card .skill__content {
+    grid-row-gap: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 2rem;
+  }
+  
+  /* Skill Details */
+  .skill__card .skill__details {
+    display: flex;
+    gap: 1rem;
+  }
+  
+  .skill__card .skill__icon {
+    color: var(--color-primary);
+    margin-top: 6px;
+  }
+  
+  .skill__card .skill__details .skill__name {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--color-text);
+    margin-top: 5px;
+  }
+  
+  .skill__card .skill__details .skill__level {
+    font-size: 14px;
+    color: var(--color-muted);
+  }
+
+/* Responsive Styles */
+@media (max-width: 1080px) {
+  #skill .skill__container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 786px) {
+  #skill {
+    padding: 3rem 1rem;
+  }
+  #skill .skill__container {
+    grid-template-columns: 1fr;
+  }
+  .skill__card {
+    padding: 20px 30px;
+  }
+  .skill__card h3 {
+    font-size: 20px;
+  }
+  .skill__card .skill__content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 425px) {
+  #skill {
+    padding: 2rem 1rem;
+  }
+  .section__header.center .primary__title {
+    font-size: 35px;
+  }
+  .skill__card {
+    padding: 15px 20px;
+  }
+  .skill__card h3 {
+    font-size: 18px;
+  }
+  .skill__card .skill__details .skill__name {
+    font-size: 13px;
+  }
+  .skill__card .skill__details .skill__level {
+    font-size: 12px;
+  }
+}
+

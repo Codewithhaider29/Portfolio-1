@@ -1,0 +1,16 @@
+/* Ensure the canvas covers the entire screen and stays behind other content */
+canvas {
+    /* position: fixed; */
+    overflow: ;
+    margin-top: 6rem;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Ensure it stays behind other content */
+    /* pointer-events: none; */
+  }
+  
+  /* Optional: Add a blur effect to the background */
+  .blur-background {
+    backdrop-filter: blur(5px); /* Adds a subtle blur effect */
+  }

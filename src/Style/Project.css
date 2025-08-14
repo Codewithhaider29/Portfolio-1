@@ -1,0 +1,256 @@
+/* Projects Section */
+#projects {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  background: var(--color-ui-1);
+  padding: 100px 0;
+}
+
+.section__wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section__header.center {
+  text-align: center;
+}
+
+.primary__title {
+  font-size: 2.5rem;
+  color: var(--color-text);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Navigation */
+nav {
+  position: relative;
+  width: 100%;
+  max-width: max-content;
+  height: 50px;
+  border-radius: var(--border-radius-3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  margin-bottom: 40px;
+  user-select: none;
+}
+
+nav button {
+  position: relative;
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-white);
+  text-decoration: none;
+  padding: 0 23px;
+  z-index: 1;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+nav button.active {
+  color: var(--color-text);
+  background-color: rgba(var(--color-primary-rgb), 0.1);
+}
+
+nav button:hover {
+  color: var(--color-text);
+}
+
+nav .active__indicator {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  height: 100%;
+  border-radius: var(--border-radius-3);
+  transition: var(--transition);
+  cursor: pointer;
+  background: var(--gradient-1);
+}
+
+/* Card Container */
+.card__container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+/* Card */
+.card {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: var(--border-radius-3);
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.card .picture {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.card .picture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card__details {
+  padding: 1.5rem;
+}
+
+.card__details .title {
+  font-size: 1.5rem;
+  color: var(--color-text);
+  margin-bottom: 1rem;
+}
+
+.card__details .description {
+  font-size: 0.9rem;
+  color: var(--color-white);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+/* Stack Container */
+.stack__container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.stack__left {
+  font-size: 0.9rem;
+  color: var(--color-white);
+}
+
+.stack__right {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.stack__box {
+  display: flex;
+    align-items: center;
+    background-color: var(--color-primary);
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    color: var(--color-text);
+    transition: background-color 0.3sease;
+}
+
+/* .stack__box:hover {
+  background-color: rgba(var(--color-primary-rgb), 0.2);
+} */
+
+.stack__box svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--color-white);
+}
+
+/* Live Preview Button */
+.live-preview-btn {
+  margin-top: 11px;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-size: 11px;
+  padding: 12px 14px;
+  border: none;
+  border-radius: var(--border-radius-2);
+  cursor: pointer;
+  transition: background-color 0.3sease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}__
+
+.live-preview-btn:hover {
+  background-color: var(--color-secondary);
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.live-preview-btn:active {
+  transform: scale(0.98);
+}
+
+/* Responsive Styles */
+@media (max-width: 1080px) {
+  .primary__title {
+    font-size: 2rem;
+  }
+
+  .card__details .title {
+    font-size: 1.25rem;
+  }
+
+  .card__details .description {
+    font-size: 0.85rem;
+  }
+
+  .btn {
+    padding: 0.65rem 1.3rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 786px) {
+  .primary__title {
+    font-size: 1.75rem;
+  }
+
+  .card__details .title {
+    font-size: 1.1rem;
+  }
+
+  .card__details .description {
+    font-size: 0.8rem;
+  }
+
+  .btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.85rem;
+  }
+
+  .card__container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 425px) {
+  .primary__title {
+    font-size: 1.5rem;
+  }
+
+  .card__details .title {
+    font-size: 1rem;
+  }
+
+  .card__details .description {
+    font-size: 0.75rem;
+  }
+
+  .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+  }
+
+  .section__wrapper {
+    padding: 0 1rem;
+  }
+}

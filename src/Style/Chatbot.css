@@ -1,0 +1,172 @@
+/* Floating Chatbot Button */
+.chatbot-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-size: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  border: none;
+  outline: none;
+  transition: var(--transition);
+  z-index: 1000;
+}
+
+.chatbot-toggle:hover {
+  background: var(--color-secondary);
+  transform: scale(1.1);
+}
+
+/* Chatbot Container */
+.chatbot-container {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  width: 350px;
+  height: 450px;
+  background: var(--color-white);
+  border-radius: var(--border-radius);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  color: var(--color-ui-1);
+  z-index: 999;
+}
+
+/* FAQ List (Scrollable) */
+.faq-list {
+  flex-grow: 1;
+  overflow-y: auto;
+  max-height: 300px;
+  padding-right: 10px;
+}
+
+/* Hide scrollbar */
+.faq-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.faq-list::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: var(--border-radius);
+}
+
+/* Category Buttons */
+.category-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.category-buttons button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: var(--color-primary);
+  color: var(--color-white);
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.category-buttons button:hover {
+  background: var(--color-secondary);
+}
+
+/* FAQ Items */
+.faq-item {
+  padding: 10px;
+  border-bottom: var(--gray-border);
+  cursor: pointer;
+}
+
+.faq-item:last-child {
+  border-bottom: none;
+}
+
+.question {
+  font-weight: bold;
+  color: var(--color-ui-1);
+}
+
+.answer {
+  margin-top: 5px;
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+/* 1080px Screens (Medium Desktops) */
+@media (max-width: 1080px) {
+  .chatbot-container {
+    width: 320px;
+    height: 420px;
+  }
+}
+
+/* 786px Screens (Tablets) */
+@media (max-width: 786px) {
+  .chatbot-container {
+    width: 300px;
+    height: 400px;
+    bottom: 80px;
+  }
+
+  .category-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .category-buttons button {
+    width: 100%;
+  }
+}
+
+/* 425px Screens (Mobile) */
+@media (max-width: 425px) {
+  .chatbot-toggle {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    bottom: 15px;
+    right: 15px;
+  }
+
+  .chatbot-container {
+    width: 90%;
+    height: 80%;
+    bottom: 70px;
+    right: 5%;
+    padding: 10px;
+  }
+
+  .faq-list {
+    max-height: 250px;
+  }
+
+  .category-buttons {
+    flex-direction: column;
+  }
+
+  .category-buttons button {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  .question {
+    font-size: 14px;
+  }
+
+  .answer {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,44 @@
+  :root {
+    --color-primary: #8750f7;
+    --color-secondary: rgba(28,20,5,0.773);
+    --color-text: #fff;
+    --color-muted: #9fa5a5;
+    --color-white: #fff;
+    --color-ui-1: #010101;
+    --color-ui-2: #181919;
+    --color-off-white: #f6f3fc;
+    --transition: all 400ms ease;
+    --gray-border: solid 0.5px #d3d3d3;
+    --border-radius-1: 4px;
+    --border-radius-2: 0.8rem;
+    --border-radius-3: 1.2rem;
+    --border-radius-4: 2rem;
+    --border-radius-5: 51px;
+    --gradient-1: linear-gradient(260deg, var(--color-secondary) 0%, var(--color-primary) 100%);
+    --gradient-2: linear-gradient(260deg, var(--color-primary) 0%, var(--color-secondary) 100%);  
+    --card-rgb: 180, 185, 188;
+      --card-border-rgb: 131, 134, 135;
+  }
+
+::-webkit-scrollbar {
+  background: var(--gradient-1);
+  height: 4px;
+  width: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  -webkit-border-radius: 1ex;
+  -webkit-box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.75);
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  overflow-x: hidden;  /* Prevents unwanted horizontal scrolling */
+  background-color: none;
+}

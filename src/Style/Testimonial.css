@@ -1,0 +1,865 @@
+
+.testimonial__title {
+    -webkit-text-fill-color: #0000;
+    background: linear-gradient(90deg, #8750f7 0, #fff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    text-align: center;
+    font-size: 43px;
+    font-weight: 900;
+    margin: 20px 0;
+    margin-bottom: 5rem;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-rows: repeat(10, 1fr);
+    gap: 13px;
+}
+    
+/* div--1  */
+.div--1 {
+    grid-column: span 3 / span 3;
+    grid-row: span 3 / span 3;
+    min-height: 300px;
+    max-height: 100px;
+    background-color: var(--color-primary);
+    /* padding: 2px 0; */
+}
+
+.div--1::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-text);
+    transition: 0.5s;
+}
+.div--1::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-text);
+    transition: 0.5s;
+}
+
+.div--1:hover::before {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear;
+    background-color: var(--color-text);
+}
+
+.div--1:hover::after {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear 0.2s;
+    background-color: var(--color-text);
+}
+
+.div--1:hover {
+    box-shadow: 0px 0px 15px var(--color-text);
+    transform: scale(1.02);
+}
+
+
+.div--1 .avatar {
+    margin-top: 25px;
+    width: 80px;
+    height: 80px;
+    margin-left: 18rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 3px;
+    background-color: gold;
+}
+
+.div--1 h1 {
+    text-align: center;
+    color: var(--color-text);
+    margin: 0px 0 5px;
+    padding: 10px 0;
+
+}
+
+.div--1 h2 {
+    text-align: center;
+    color: var(--color-text);
+    margin: 10px 0 5px;
+    /* padding: 10px 0; */
+}
+
+.div--1 p {
+    text-align: center;
+    color: var(--color-text);
+    margin: 10px 0 5px;
+}
+
+.div--1 .rating {
+    text-align: center;
+    color: yellow;
+    margin: 10px 0 5px;
+}
+
+
+/* div--2  */
+.div--2 {
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-column-start: 4;
+    background-color: var(--color-secondary);
+}
+
+.div--2::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-primary);
+    transition: 0.5s;
+}
+.div--2::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-primary);
+    transition: 0.5s;
+}
+
+.div--2:hover::before {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear;
+    background-color: var(--color-primary);
+}
+
+.div--2:hover::after {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear 0.2s;
+    background-color: var(--color-primary);
+}
+
+.div--2:hover {
+    box-shadow: 0px 0px 15px var(--color-primary);
+    transform: scale(1.02);
+}
+
+.div--2 .avatar {
+    margin-top: 25px;
+    width: 80px;
+    height: 80px;
+    margin-left: 11.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 3px;
+    background-color: gold;
+}
+
+.div--2 h1 {
+    text-align: center;
+    color: var(--color-text);
+    margin: 0px 0 5px;
+    padding: 10px 0;
+
+}
+
+.div--2 h2 {
+    text-align: center;
+    color: var(--color-text);
+    margin: 10px 0 5px;
+    /* padding: 10px 0; */
+}
+
+.div--2 p {
+    text-align: center;
+    color: var(--color-text);
+    margin: 10px 0 5px;
+}
+
+.div--2 .rating {
+    text-align: center;
+    color: yellow;
+    margin: 10px 0 5px;
+}
+
+
+/* div--3  */
+.div--3 {
+    grid-column: span 3 / span 3;
+    grid-row: span 4 / span 4;
+    grid-column-start: 3;
+    grid-row-start: 4;
+    background-color: var(--color-text);
+}
+
+.div--3::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-primary);
+    transition: 0.5s;
+}
+.div--3::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-primary);
+    transition: 0.5s;
+}
+
+.div--3:hover::before {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear;
+    background-color: var(--color-primary);
+}
+
+.div--3:hover::after {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear 0.2s;
+    background-color: var(--color-primary);
+}
+
+.div--3:hover {
+    box-shadow: 0px 0px 15px var(--color-primary);
+    transform: scale(1.02);
+}
+
+.div--3 .avatar {
+    margin-top: 25px;
+    width: 80px;
+    height: 80px;
+    margin-left: 18rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 3px;
+    background-color: gold;
+}
+
+.div--3 h1 {
+    text-align: center;
+    color: var(--color-secondary);
+    margin: 0px 0 5px;
+    padding: 10px 0;
+
+}
+
+.div--3 h2 {
+    text-align: center;
+    color: var(--color-secondary);
+    margin: 10px 0 5px;
+}
+
+.div--3 p {
+    text-align: center;
+    color: var(--color-secondary);
+    margin: 10px 0 5px;
+}
+
+.div--3 .rating {
+    text-align: center;
+    color: var(--color-primary);
+    margin: 10px 0 5px;
+}
+
+/* div--4  */
+
+.div--4 {
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-column-start: 6;
+    grid-row-start: 1;
+    background-color: var(--color-text);
+}
+
+.div--4::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-primary);
+    transition: 0.5s;
+}
+.div--4::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-primary);
+    transition: 0.5s;
+}
+
+.div--4:hover::before {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear;
+    background-color: var(--color-primary);
+}
+
+.div--4:hover::after {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear 0.2s;
+    background-color: var(--color-primary);
+}
+
+.div--4:hover {
+    box-shadow: 0px 0px 15px var(--color-primary);
+    transform: scale(1.02);
+}
+
+
+.div--4 .avatar {
+    margin-top: 25px;
+    width: 80px;
+    height: 80px;
+    margin-left: 11rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 3px;
+    background-color: gold;
+}
+
+.div--4 h1 {
+    text-align: center;
+    color: var(--color-ui-1);
+    margin: 0px 0 5px;
+    padding: 10px 0;
+
+}
+
+.div--4 h2 {
+    text-align: center;
+    color: var(--color-ui-1);
+    margin: 10px 0 5px;
+}
+
+.div--4 p {
+    text-align: center;
+    color: var(--color-ui-1);
+    margin: 10px 0 5px;
+}
+
+.div--4 .rating {
+    text-align: center;
+    color: var(--color-primary);
+    margin: 10px 0 5px;
+} 
+
+
+/* div 5 */
+.div--5 {
+    grid-column: span 2 / span 2;
+    grid-row: span 4 / span 4;
+    grid-column-start: 1;
+    grid-row-start: 4;
+    background-color: var(--color-secondary);
+}
+
+.div--5::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-text);
+    transition: 0.5s;
+}
+.div--5::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-text);
+    transition: 0.5s;
+}
+
+.div--5:hover::before {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear;
+    background-color: var(--color-text);
+}
+
+.div--5:hover::after {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear 0.2s;
+    background-color: var(--color-text);
+}
+
+.div--5:hover {
+    box-shadow: 0px 0px 15px var(--color-text);
+    transform: scale(1.02);
+}
+
+
+.div--5 .avatar {
+    margin-top: 25px;
+    width: 80px;
+    height: 80px;
+    margin-left: 11rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 3px;
+    background-color: gold;
+}
+
+.div--5 h1 {
+    text-align: center;
+    color: var(--color-text);
+    margin: 0px 0 5px;
+    padding: 10px 0;
+
+}
+
+.div--5 h2 {
+    text-align: center;
+    color: var(--color-text);
+    margin: 10px 0 5px;
+}
+
+.div--5 p {
+    text-align: center;
+    color: var(--color-text);
+    margin: 10px 0 5px;
+}
+
+.div--5 .rating {
+    text-align: center;
+    color: yellow;
+    margin: 10px 0 5px;
+}
+
+
+/* div 6 */
+.div--6 {
+    grid-column: span 3 / span 3;
+    grid-row: span 3 / span 3;
+    grid-column-start: 1;
+    grid-row-start: 8;
+    background-color: var(--color-primary);
+}
+
+.div--6::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-text);
+    transition: 0.5s;
+}
+.div--6::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-text);
+    transition: 0.5s;
+}
+
+.div--6:hover::before {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear;
+    background-color: var(--color-text);
+}
+
+.div--6:hover::after {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear 0.2s;
+    background-color: var(--color-text);
+}
+
+.div--6:hover {
+    box-shadow: 0px 0px 15px var(--color-text);
+    transform: scale(1.02);
+}
+
+
+.div--6 .avatar {
+    margin-top: 25px;
+    width: 80px;
+    height: 80px;
+    margin-left: 18rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 3px;
+    background-color: gold;
+}
+
+.div--6 h1 {
+    text-align: center;
+    color: var(--color-text);
+    margin: 0px 0 5px;
+    padding: 10px 0;
+
+}
+
+.div--6 h2 {
+    text-align: center;
+    color: var(--color-text);
+    margin: 10px 0 5px;
+}
+
+.div--6 p {
+    text-align: center;
+    color: var(--color-text);
+    margin: 10px 0 5px;
+}
+
+.div--6 .rating {
+    text-align: center;
+    color: yellow;
+    margin: 10px 0 5px;
+}
+
+
+/* div 7  */
+
+.div--7 {
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-column-start: 6;
+    grid-row-start: 4;
+    background-color: var(--color-primary);
+}
+
+.div--7::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-text);
+    transition: 0.5s;
+}
+.div--7::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-text);
+    transition: 0.5s;
+}
+
+.div--7:hover::before {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear;
+    background-color: var(--color-text);
+}
+
+.div--7:hover::after {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear 0.2s;
+    background-color: var(--color-text);
+}
+
+.div--7:hover {
+    box-shadow: 0px 0px 15px var(--color-text);
+    transform: scale(1.02);
+}
+
+
+.div--7 .avatar {
+    margin-top: 25px;
+    width: 80px;
+    height: 80px;
+    margin-left: 11rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 3px;
+    background-color: gold;
+}
+
+.div--7 h1 {
+    text-align: center;
+    color: var(--color-text);
+    margin: 0px 0 5px;
+    padding: 10px 0;
+
+}
+
+.div--7 h2 {
+    text-align: center;
+    color: var(--color-text);
+    margin: 10px 0 5px;
+}
+
+.div--7 p {
+    text-align: center;
+    color: var(--color-text);
+    margin: 10px 0 5px;
+}
+
+.div--7 .rating {
+    text-align: center;
+    color: yellow;
+    margin: 10px 0 5px;
+}
+
+
+/* div 8 */
+
+.div--8 {
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-column-start: 4;
+    grid-row-start: 8;
+    background-color: var(--color-text);
+}
+
+.div--8::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-primary);
+    transition: 0.5s;
+}
+.div--8::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-primary);
+    transition: 0.5s;
+}
+
+.div--8:hover::before {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear;
+    background-color: var(--color-primary);
+}
+
+.div--8:hover::after {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear 0.2s;
+    background-color: var(--color-primary);
+}
+
+.div--8:hover {
+    box-shadow: 0px 0px 15px var(--color-primary);
+    transform: scale(1.02);
+}
+
+.div--8 .avatar {
+    margin-top: 25px;
+    width: 80px;
+    height: 80px;
+    margin-left: 11rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 3px;
+    background-color: gold;
+}
+
+.div--8 h1 {
+    text-align: center;
+    color: var(--color-ui-1);
+    margin: 0px 0 5px;
+    padding: 10px 0;
+
+}
+
+.div--8 h2 {
+    text-align: center;
+    color: var(--color-ui-1);
+    margin: 10px 0 5px;
+}
+
+.div--8 p {
+    text-align: center;
+    color: var(--color-ui-1);
+    margin: 10px 0 5px;
+}
+
+.div--8 .rating {
+    text-align: center;
+    color: var(--color-primary);
+    margin: 10px 0 5px;
+}
+
+
+/* div 9 */
+.div--9 {
+    grid-column: span 2 / span 2;
+    grid-row: span 4 / span 4;
+    grid-column-start: 6;
+    grid-row-start: 7;
+    background-color: var(--color-secondary);
+}
+
+
+.div--9::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-primary);
+    transition: 0.5s;
+}
+.div--9::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: var(--color-primary);
+    transition: 0.5s;
+}
+
+.div--9:hover::before {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear;
+    background-color: var(--color-primary);
+}
+
+.div--9:hover::after {
+    width: 100%;
+    height: 3px;
+    transition: width 0.2s linear 0.2s;
+    background-color: var(--color-primary);
+}
+
+.div--9:hover {
+    box-shadow: 0px 0px 15px var(--color-primary);
+    transform: scale(1.02);
+}
+
+
+.div--9 .avatar {
+    margin-top: 25px;
+    width: 80px;
+    height: 80px;
+    margin-left: 11rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 3px;
+    background-color: gold;
+}
+
+.div--9 h1 {
+    text-align: center;
+    color: var(--color-text);
+    margin: 0px 0 5px;
+    padding: 10px 0;
+
+}
+
+.div--9 h2 {
+    text-align: center;
+    color: var(--color-text);
+    margin: 10px 0 5px;
+}
+
+.div--9 p {
+    text-align: center;
+    color: var(--color-text);
+    margin: 10px 0 5px;
+}
+
+.div--9 .rating {
+    text-align: center;
+    color: yellow;
+    margin: 10px 0 5px;
+}
+/* Default styles (already provided) */
+
+/* Responsive Design */
+@media (max-width: 1080px) {
+    .parent {
+        grid-template-columns: repeat(6, 1fr);
+        grid-template-rows: repeat(12, auto);
+    }
+    .div--1 .avatar, .div--3 .avatar, .div--6 .avatar {
+        margin-left: 10rem;
+    }
+    .div--2 .avatar, .div--4 .avatar, .div--5 .avatar, .div--7 .avatar, .div--8 .avatar, .div--9 .avatar {
+        margin-left: 8rem;
+    }
+}
+
+@media (max-width: 786px) {
+    .parent {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(14, auto);
+    }
+    .div--1, .div--2, .div--3, .div--4, .div--5, .div--6, .div--7, .div--8, .div--9 {
+        grid-column: span 4;
+        grid-row: span 2;
+    }
+    .div--1 .avatar, .div--3 .avatar, .div--6 .avatar {
+        margin-left: 13rem;
+    }
+    .div--2 .avatar, .div--4 .avatar, .div--5 .avatar, .div--7 .avatar, .div--8 .avatar, .div--9 .avatar {
+        margin-left: 13rem;
+    }
+}
+
+@media (max-width: 425px) {
+    .parent {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(18, auto);
+    }
+    .div--1, .div--2, .div--3, .div--4, .div--5, .div--6, .div--7, .div--8, .div--9 {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+    .div--1 .avatar, .div--3 .avatar, .div--6 .avatar {
+        margin-left: 9rem;
+    }
+    .div--2 .avatar, .div--4 .avatar, .div--5 .avatar, .div--7 .avatar, .div--8 .avatar, .div--9 .avatar {
+        margin-left: 9rem;
+    }
+    .testimonial__title {
+        font-size: 30px;
+    }
+}
+

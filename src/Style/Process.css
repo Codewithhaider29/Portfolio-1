@@ -1,0 +1,274 @@
+/* Default Styles (Desktop) */
+.progress-container {
+  margin: 10rem;
+  padding: 0 20px;
+}
+
+/* Heading Styles */
+.primary__title__services {
+  background: linear-gradient(to right, var(--color-primary) 0, var(--color-white) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-size: 53px;
+  font-weight: 900;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* Progress Bar Container */
+.progress-container #progress-bar-container {
+  position: relative;
+  width: 90%;
+  margin: auto;
+  height: 100px;
+  margin-top: 65px;
+}
+
+/* Steps List */
+.progress-container ul {
+  padding: 0;
+  margin: 0;
+  padding-top: 15px;
+  z-index: 99;
+  position: absolute;
+  width: 100%;
+  margin-top: -40px;
+}
+
+/* Step Items */
+.progress-container li {
+  list-style: none;
+  float: left;
+  width: 20%;
+  text-align: center;
+  color: var(--color-muted);
+  text-transform: uppercase;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: var(--transition);
+  vertical-align: bottom;
+  height: 60px;
+  position: relative;
+}
+
+/* Step Inner Text */
+.progress-container li .step-inner {
+  color: var(--color-white);
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+}
+
+/* Step Hover & Active States */
+.progress-container li:hover,
+.progress-container li.active {
+  color: var(--color-primary);
+}
+
+/* Step Indicators (Triangle Shape) */
+.progress-container li:before {
+  content: " ";
+  display: block;
+  margin: auto;
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-top: 15px solid var(--color-white);
+  transition: var(--transition);
+}
+
+/* Active & Hover Indicator */
+.progress-container li.active:before,
+.progress-container li:hover:before {
+  border-top: 15px solid var(--color-primary);
+}
+
+/* Step Dot Indicator */
+.progress-container li:after {
+  content: " ";
+  display: block;
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-white);
+  margin: auto;
+  border: solid 7px var(--color-primary);
+  border-radius: 50%;
+  margin-top: 60px;
+  box-shadow: 0 2px 13px -1px rgba(0, 0, 0, 0.3);
+  transition: var(--transition);
+}
+
+/* Active & Hover Dot Indicator */
+.progress-container li:hover:after,
+.progress-container li.active:after {
+  background: var(--color-white);
+}
+
+/* Progress Line */
+.progress-container #line {
+  width: 80%;
+  margin: auto;
+  background: var(--color-white);
+  height: 5px;
+  position: absolute;
+  left: 10%;
+  top: 57px;
+  z-index: 1;
+  border-radius: 50px;
+  transition: var(--transition);
+}
+
+/* Progress Line Fill */
+.progress-container #line-progress {
+  width: 0%;
+  height: 100%;
+  background: var(--gradient-1);
+  position: absolute;
+  z-index: 2;
+  border-radius: 50px;
+  transition: var(--transition);
+}
+
+/* Progress Content Section */
+.progress-container #progress-content-section {
+  width: 90%;
+  margin: auto;
+  background: var(--color-ui-2);
+  border-radius: var(--border-radius-2);
+  box-shadow: 15px 14px 22px -8px rgba(0, 0, 0, 0.4);
+}
+
+/* Section Content */
+.progress-container .section-content {
+  padding: 30px 40px;
+  text-align: center;
+  display: none;
+  animation: FadeInUp 700ms ease 1;
+  animation-fill-mode: forwards;
+  transform: translateY(15px);
+  opacity: 0;
+}
+
+/* Active Section */
+.progress-container .section-content.active {
+  display: block;
+}
+
+/* Section Headings */
+.progress-container .section-content h2 {
+  font-size: 25px;
+  text-transform: uppercase;
+  color: var(--color-white);
+  letter-spacing: 2px;
+}
+
+/* Section Paragraphs */
+.progress-container .section-content p {
+  font-size: 17px;
+  line-height: 1.7em;
+  color: var(--color-muted);
+}
+
+/* Fade-in Animation */
+@keyframes FadeInUp {
+  0% {
+    transform: translateY(15px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 1080px) {
+  .progress-container {
+    margin: 5rem;
+    padding: 0 15px;
+    background-color: transparent;
+  }
+  .primary__title__services {
+    font-size: 45px;
+  }
+}
+
+@media screen and (max-width: 786px) {
+  .progress-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: transparent;
+  }
+
+  .progress-container .primary__title__services {
+    text-align: center;
+    font-size: 30px;
+
+  }
+
+
+  .progress-container #progress-content-section {
+    background-color: transparent;
+  }
+
+  .progress-container ul, .progress-container #progress-bar-container {
+    display: none;
+  }
+  .progress-container .section-content {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 20px;
+    margin-left: -1rem;
+    background: var(--color-ui-2);
+    padding: 20px;
+    border-radius: var(--border-radius-2);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+  .progress-container .section-content h2 {
+    font-size: 20px;
+    color: var(--color-white);
+  }
+  .progress-container .section-content p {
+    font-size: 14px;
+    color: var(--color-white);
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .progress-container {
+    padding: 0 10px;
+    
+  }
+  .progress-container #progress-content-section {
+    background-color: transparent;
+  }
+  .primary__title__services {
+    font-size: 30px;
+    margin-bottom: 5px;
+    /* margin-left: 1rem; */
+
+
+  }
+  .progress-container ul, .progress-container #progress-bar-container {
+    display: none;
+  }
+  .progress-container .section-content {
+    width: 100%;
+    max-width: 350px;
+    padding: 15px;
+    margin-left: -1rem;
+  }
+  .progress-container .section-content h2 {
+    font-size: 20px;
+    color: var(--color-white);
+  }
+  .progress-container .section-content p {
+    font-size: 14px;
+    color: var(--color-white);
+  }
+}

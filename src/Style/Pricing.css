@@ -1,0 +1,224 @@
+/* Pricing Container */
+.pricing-container {
+    text-align: center;
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.heading {
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+}
+
+.heading span {
+    color: var(--color-text);
+    font-weight: 400;
+}
+
+/* Pricing Buttons */
+
+.pricing-nav {
+    position: relative;
+    width: 100%;
+    max-width: max-content;
+    height: 50px;
+    border-radius: var(--border-radius-3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    margin-bottom: 40px;
+    user-select: none;
+}
+
+.pricing-nav button {
+    position: relative;
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--color-white);
+    text-decoration: none;
+    padding: 0 23px;
+    z-index: 1;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+.pricing-nav button.active {
+    color: var(--color-text);
+    background-color: rgba(var(--color-primary-rgb), 0.1);
+}
+
+.pricing-nav button:hover {
+    color: var(--color-text);
+}
+
+.pricing-nav .active__indicator {
+    position: absolute;
+    top: 0;
+    left: -10px;
+    z-index: 0;
+    height: 100%;
+    width: 100px;
+    border-radius: var(--border-radius-3);
+    transition: var(--transition);
+    cursor: pointer;
+    background: var(--gradient-1);
+}
+
+
+/* Plans Container */
+.plans-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+
+
+/* Pricing Card */
+
+/* Gradient Background Styles */
+.gradient {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: var(--border-radius-3);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.gradient:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Highlighted Cards */
+.highlighted {
+    background: linear-gradient(135deg, rgba(255, 215, 0, 0.2), rgba(255, 140, 0, 0.2));
+    border: 2px solid rgba(255, 140, 0, 0.5);
+    box-shadow: 0 0 15px rgba(255, 140, 0, 0.4);
+    font-weight: bold;
+}
+
+.pricing-card {
+    background: var(--gradient-1);
+    padding: 20px;
+    border-radius: var(--border-radius-3);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    max-width: 300px;
+    text-align: center;
+    transition: var(--transition);
+    flex: 1 1 300px;
+}
+
+.pricing-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Icon */
+.icon {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: var(--color-primary);
+}
+
+/* Plan Name and Price */
+.pricing-card h2 {
+    font-size: 1.5rem;
+    color: var(--color-text);
+    margin-bottom: 10px;
+}
+
+.pricing-card h3 {
+    font-size: 2rem;
+    color: var(--color-primary);
+    margin-bottom: 15px;
+}
+
+/* Features List */
+.pricing-card ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.pricing-card ul li {
+    margin: 10px 0;
+    font-size: 1rem;
+    color: var(--color-muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.pricing-card ul li::before {
+    content: "✔";
+    color: var(--color-primary);
+    font-size: 1.2rem;
+}
+
+/* Order Now Button */
+.pricing-btn-box1 {
+    margin-top: 15px;
+}
+
+.pricing-btn-box1 .pricing-btn {
+    background: none;
+    border: 2px solid var(--color-primary);
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    color: var(--color-primary);
+    border-radius: 25px;
+    transition: var(--transition);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.pricing-btn-box1 .pricing-btn:hover {
+    background: var(--color-primary);
+    color: var(--color-white);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.pricing-btn-box1 .pricing-btn.active {
+    background: var(--color-primary);
+    color: var(--color-white);
+    font-weight: 600;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 1080px) {
+    .plans-container {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 786px) {
+    .plans-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .pricing-card {
+        width: 80%;
+        max-width: 350px;
+    }
+}
+
+@media (max-width: 425px) {
+    .pricing-card {
+        width: 100%;
+        max-width: 90%;
+    }
+}

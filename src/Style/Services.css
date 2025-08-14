@@ -1,0 +1,187 @@
+#services {
+    background: var(--color-ui-1);
+    padding: 50px 0;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+#services .services__group {
+    grid-gap: 20px;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 50px;
+}
+
+#services .service {
+    border-radius: var(--border-radius-3);
+    color: var(--color-text);
+    cursor: pointer;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 40px 25px;
+    position: relative;
+    text-align: center;
+}
+
+#services .service:after,
+#services .service:before {
+    content: "";
+    position: absolute;
+}
+
+#services .service:before {
+    animation: spin 9s linear infinite;
+    animation-play-state: paused;
+    background-image: conic-gradient(var(--color-primary), #0000 60deg, #0000 180deg, var(--color-primary), #0000 240deg);
+    height: 200%;
+    inset: -50%;
+    width: 200%;
+    z-index: -2;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(-1turn);
+    }
+}
+
+#services .service:hover:before {
+    animation-play-state: running;
+}
+
+#services .service:after {
+    background: var(--color-ui-2);
+    border-radius: .95rem;
+    inset: .25rem;
+    transition: var(--transition);
+    z-index: -1;
+}
+
+#services .service .service__top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+#services .service .service__icon {
+    display: contents;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-ui-2);
+    border: 1px solid var(--color-primary);
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    font-size: 30px;
+    color: var(--color-primary);
+}
+
+#services .service .title {
+    -webkit-text-fill-color: #0000;
+    background: linear-gradient(to right, var(--color-primary) 0, var(--color-white) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    font-size: 25px;
+}
+
+#services .primary__title__services {
+    background: linear-gradient(to right, var(--color-primary) 0, var(--color-white) 100%);
+    -webkit-background-clip: text; /* For Safari */
+    background-clip: text;
+    color: transparent; /* Hide the original text color */
+    font-size: 25px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 53px;
+    font-weight: 900;
+}
+
+#services .service .description {
+    font-size: 16px;
+    line-height: 25px;
+    text-align: center;
+    transition: var(--transition);
+}
+
+#services .service:hover .description {
+    color: var(--color-text);
+}
+
+#services .service .service__bottom {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+#services .service .btn.btn__primary {
+    background: linear-gradient(260deg, var(--color-secondary) 0, var(--color-primary) 100%);
+    background-size: 200% auto;
+}
+
+#services .service .btn.btn__primary:hover {
+    background-position: 100%!important;
+}
+
+
+@media (max-width: 1080px) {
+    #services .services__group {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 786px) {
+    #services .services__group {
+        grid-template-columns: 1fr;
+    }
+
+    #services .service {
+        padding: 30px 20px;
+    }
+
+    #services .service .title {
+        font-size: 22px;
+    }
+
+    #services .service .description {
+        font-size: 14px;
+    }
+
+    #services .service .service__icon {
+        width: 50px;
+        height: 50px;
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 425px) {
+    #services {
+        padding: 30px 0;
+    }
+
+    #services .primary__title__services {
+        font-size: 40px;
+    }
+
+    #services .service {
+        padding: 20px 15px;
+    }
+
+    #services .service .title {
+        font-size: 20px;
+    }
+
+    #services .service .description {
+        font-size: 12px;
+    }
+
+    #services .service .service__icon {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+}
